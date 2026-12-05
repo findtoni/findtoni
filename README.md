@@ -1,43 +1,43 @@
  ### hey there :wave:
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-250%20hrs%2051%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-252%20hrs%2054%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Vue                      8 hrs 29 mins       ██████████████░░░░░░░░░░░   56.43 % 
-TypeScript               4 hrs 58 mins       ████████░░░░░░░░░░░░░░░░░   33.06 % 
-Markdown                 50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.61 % 
-Other                    27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.02 % 
-JSON                     10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.13 % 
+Vue                      6 hrs 12 mins       ████████████░░░░░░░░░░░░░   48.14 % 
+TypeScript               4 hrs 21 mins       ████████░░░░░░░░░░░░░░░░░   33.81 % 
+Other                    1 hr 4 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.28 % 
+Markdown                 50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.56 % 
+JSON                     17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.26 % 
 
 🔥 Editors: 
-VS Code                  11 hrs 47 mins      ████████████████████░░░░░   78.34 % 
-Codex Vscode             3 hrs 15 mins       █████░░░░░░░░░░░░░░░░░░░░   21.66 % 
+VS Code                  8 hrs 58 mins       █████████████████░░░░░░░░   69.69 % 
+Codex Vscode             3 hrs 54 mins       ████████░░░░░░░░░░░░░░░░░   30.31 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 9 hrs 14 mins (61.34%)
+⏱ AI Coding Time: 8 hrs 34 mins (66.61%)
 
-✍️ 556 lines written by AI, 1,138 lines written by hand (32.82% AI-written)
+✍️ 303 lines written by AI, 2,229 lines written by hand (11.97% AI-written)
 
-🔤 2,516,136 Input Tokens, 271,511 Output Tokens
+🔤 2,835,468 Input Tokens, 267,995 Output Tokens
 
-💵 $26.89 Estimated AI Cost This Week
+💵 $27.60 Estimated AI Cost This Week
 
-🧠 14 AI Sessions, 184 AI Prompts
+🧠 14 AI Sessions, 151 AI Prompts
 
-GPT                      684 lines           █████████████████████████   100.00 % 
+GPT                      341 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 32.82% of written lines came from AI
-📄 Detailed Prompter — average 1,126 characters per prompt
-🔁 Iterative Prompter — average 13 prompts per session
-🔍 Hands-On Reviewer — 76.77% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 11.97% of written lines came from AI
+📄 Detailed Prompter — average 1,384 characters per prompt
+🔁 Iterative Prompter — average 11 prompts per session
+🔍 Hands-On Reviewer — 89.43% of changed lines were hand-edited
 ```
 
 

@@ -1,47 +1,47 @@
  ### hey there :wave:
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-295%20hrs%2020%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-298%20hrs%2042%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Vue                      15 hrs 44 mins      ███████████░░░░░░░░░░░░░░   43.20 % 
-TypeScript               10 hrs 42 mins      ███████░░░░░░░░░░░░░░░░░░   29.37 % 
-Markdown                 3 hrs 26 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.45 % 
-Other                    2 hrs 3 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.64 % 
-JSON                     1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.36 % 
+Vue                      18 hrs 25 mins      ███████████░░░░░░░░░░░░░░   45.64 % 
+TypeScript               11 hrs 38 mins      ███████░░░░░░░░░░░░░░░░░░   28.84 % 
+Markdown                 3 hrs 44 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.29 % 
+Other                    2 hrs 9 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.36 % 
+JSON                     1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
 
 🔥 Editors: 
-VS Code                  15 hrs 54 mins      ███████████░░░░░░░░░░░░░░   43.67 % 
-Copilot CLI              11 hrs 9 mins       ████████░░░░░░░░░░░░░░░░░   30.61 % 
-Codex Vscode             6 hrs 16 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.21 % 
-Copilot                  3 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.47 % 
+VS Code                  19 hrs 48 mins      ████████████░░░░░░░░░░░░░   49.09 % 
+Copilot CLI              11 hrs 41 mins      ███████░░░░░░░░░░░░░░░░░░   28.98 % 
+Codex Vscode             5 hrs 28 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.57 % 
+Copilot                  3 hrs 21 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.32 % 
 Kiro                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 29 hrs 12 mins (80.18%)
+⏱ AI Coding Time: 30 hrs 31 mins (75.64%)
 
-✍️ 9,050 lines written by AI, 871 lines written by hand (91.22% AI-written)
+✍️ 8,955 lines written by AI, 1,587 lines written by hand (84.95% AI-written)
 
-🔤 17,020,990 Input Tokens, 1,658,479 Output Tokens
+🔤 16,488,908 Input Tokens, 1,661,064 Output Tokens
 
-💵 $294.45 Estimated AI Cost This Week
+💵 $315.27 Estimated AI Cost This Week
 
-🧠 61 AI Sessions, 429 AI Prompts
+🧠 64 AI Sessions, 456 AI Prompts
 
-Gemini                   5,509 lines         ██████████████░░░░░░░░░░░   57.39 % 
-GPT                      4,090 lines         ███████████░░░░░░░░░░░░░░   42.61 % 
+Gemini                   5,509 lines         ███████████████░░░░░░░░░░   58.26 % 
+GPT                      3,947 lines         ██████████░░░░░░░░░░░░░░░   41.74 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 91.22% of written lines came from AI
-📄 Detailed Prompter — average 746 characters per prompt
+🤖 AI-Driven — 84.95% of written lines came from AI
+📄 Detailed Prompter — average 828 characters per prompt
 🔁 Iterative Prompter — average 7 prompts per session
-🚀 High AI Trust — 38.66% of changed lines were hand-edited
+🚀 High AI Trust — 44.8% of changed lines were hand-edited
 ```
 
 

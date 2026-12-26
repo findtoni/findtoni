@@ -1,47 +1,7 @@
  ### hey there :wave:
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-308%20hrs%2026%20mins-blue?style=flat)
-
-📊 **This Week I Spent My Time On** 
-
-```text
-💬 Programming Languages: 
-TypeScript               10 hrs 37 mins      ████████████░░░░░░░░░░░░░   48.75 % 
-Vue                      5 hrs 33 mins       ██████░░░░░░░░░░░░░░░░░░░   25.47 % 
-Markdown                 2 hrs 28 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.35 % 
-Bash                     56 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.29 % 
-JSON                     36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.77 % 
-
-🔥 Editors: 
-VS Code                  15 hrs 3 mins       █████████████████░░░░░░░░   69.09 % 
-Codex Vscode             4 hrs 56 mins       ██████░░░░░░░░░░░░░░░░░░░   22.68 % 
-Copilot CLI              1 hr 4 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.96 % 
-Copilot                  41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.21 % 
-Kiro                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 13 hrs 6 mins (60.14%)
-
-✍️ 201 lines written by AI, 1,646 lines written by hand (10.88% AI-written)
-
-🔤 3,965,757 Input Tokens, 546,737 Output Tokens
-
-💵 $216.47 Estimated AI Cost This Week
-
-🧠 33 AI Sessions, 205 AI Prompts
-
-GPT                      296 lines           █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 10.88% of written lines came from AI
-📄 Detailed Prompter — average 1,146 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🔍 Hands-On Reviewer — 93.53% of changed lines were hand-edited
-```
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-310%20hrs%2047%20mins-blue?style=flat)
 
 
 <!--END_SECTION:waka-->

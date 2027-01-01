@@ -7,37 +7,37 @@
 
 ```text
 💬 Programming Languages: 
-TypeScript               7 hrs 19 mins       ████████████████████░░░░░   79.21 % 
-Bash                     44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.05 % 
-Markdown                 30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.52 % 
-JavaScript               26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.74 % 
-JSON                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.39 % 
+TypeScript               7 hrs 11 mins       ████████████████████░░░░░   79.85 % 
+Bash                     38 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.08 % 
+Markdown                 30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.66 % 
+JavaScript               26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.86 % 
+JSON                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.43 % 
 
 🔥 Editors: 
-VS Code                  6 hrs 23 mins       █████████████████░░░░░░░░   69.20 % 
-Codex Vscode             2 hrs 50 mins       ████████░░░░░░░░░░░░░░░░░   30.80 % 
+VS Code                  6 hrs 9 mins        █████████████████░░░░░░░░   68.40 % 
+Codex Vscode             2 hrs 50 mins       ████████░░░░░░░░░░░░░░░░░   31.60 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 52 mins (74.34%)
+⏱ AI Coding Time: 6 hrs 49 mins (75.81%)
 
 ✍️ 45 lines written by AI, 223 lines written by hand (16.79% AI-written)
 
-🔤 1,477,923 Input Tokens, 303,693 Output Tokens
+🔤 1,467,902 Input Tokens, 303,242 Output Tokens
 
 💵 $79.42 Estimated AI Cost This Week
 
-🧠 18 AI Sessions, 123 AI Prompts
+🧠 17 AI Sessions, 121 AI Prompts
 
 GPT                      49 lines            █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 16.79% of written lines came from AI
-📝 Concise Prompter — average 448 characters per prompt
+📝 Concise Prompter — average 422 characters per prompt
 🔁 Iterative Prompter — average 7 prompts per session
-🔍 Hands-On Reviewer — 88.96% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 88.94% of changed lines were hand-edited
 ```
 
 
